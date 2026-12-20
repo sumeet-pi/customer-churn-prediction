@@ -1,9 +1,10 @@
 # Customer Churn Prediction
 
-A notebook-first, beginner-friendly machine-learning project using the IBM
-Telco Customer Churn dataset. The notebook covers data cleaning, exploration,
-preprocessing, Logistic Regression and Random Forest, model evaluation, feature
-importance, saving the selected model, and a sample customer prediction.
+Churn prediction on the IBM Telco dataset (7,032 customers). This beginner-
+friendly notebook compares Logistic Regression and Random Forest using
+leakage-free scikit-learn pipelines. Logistic Regression was selected (recall
+0.80, ROC-AUC 0.835). It includes EDA, evaluation, feature importance, and a
+saved model for reuse, using Python, pandas, and scikit-learn.
 
 ## Project structure
 
